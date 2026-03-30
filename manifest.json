@@ -1,18 +1,18 @@
 {
   "manifest_version": 3,
   "name": "AXAG DevTools",
-  "version": "1.0.0",
-  "description": "Agent Experience Accessibility Guidelines visualizer overlay.",
-  "action": {
-    "default_popup": "index.html"
+  "version": "1.0.1",
+  "description": "Agent Experience Accessibility Guidelines visualizer overlay. Inspect and highlight axag-* semantic annotations on any page.",
+  "icons": {
+    "128": "icon128.png"
   },
-  "content_scripts": [
-    {
-      "matches": ["<all_urls>"],
-      "js": ["src/content.ts"],
-      "css": ["src/content.css"],
-      "all_frames": true
-    }
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "AXAG DevTools"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
   ],
-  "permissions": ["activeTab", "scripting"]
+  "homepage_url": "https://axag.org"
 }
